@@ -1,0 +1,10 @@
+task_id,condition,quality_pass,total_tokens,wall_seconds,diagnostic_steps,human_interventions,promoted_memory_reused,source
+duplicate-payment,no_memory,False,12,1.7e-05,0,0,False,measured
+duplicate-payment,full_context,True,1269,9e-06,1,0,False,measured
+webhook-retry,no_memory,False,13,5e-06,0,0,False,measured
+webhook-retry,full_context,True,1270,5e-06,1,0,False,measured
+mobile-retry,no_memory,False,13,3e-06,0,0,False,measured
+mobile-retry,full_context,True,1270,3e-06,1,0,False,measured
+duplicate-payment,meko,True,76,3.947422,1,0,True,measured
+webhook-retry,meko,True,86,4.217947,1,0,True,measured
+mobile-retry,meko,True,86,4.07754,1,0,True,measured

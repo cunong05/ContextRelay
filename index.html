@@ -60,7 +60,7 @@ quality  <span class="pass">PASS</span>         1 charge</pre>
 <div class="metric"><span>Quality gate</span><strong id="quality" class="pass">PASS</strong></div>
 </div>
 </div>
-<footer>Recorded live proof on 17 December 2026: Agent A stored the lesson, promotion inserted it into shared knowledge, Agent B retrieved it with rerank score 0.9998, and the fixed scenario produced one charge. Source and setup: <a href="https://github.com/cunong05/ContextRelay">github.com/cunong05/ContextRelay</a>.</footer>
+<section class="story" aria-label="Paired benchmark"><article class="card"><div class="step">No shared memory</div><h2>0/3 quality pass</h2><p>The retry repeats the original bug.</p></article><article class="card"><div class="step">Full context</div><h2>3/3 · 1270 tokens</h2><p>Median estimated context tokens among passing runs.</p></article><article class="card"><div class="step">Meko shared memory</div><h2>3/3 · 86 tokens</h2><p>Same quality with about 93 percent fewer estimated context tokens in this three-task synthetic benchmark.</p></article></section><footer>Paired benchmark method and limits are documented in BENCHMARK.md. Token counts are character based estimates, not model billing tokens. Recorded live proof on 17 December 2026: Agent A stored the lesson, promotion inserted it into shared knowledge, Agent B retrieved it with rerank score 0.9998, and the fixed scenario produced one charge. Source and setup: <a href="https://github.com/cunong05/ContextRelay">github.com/cunong05/ContextRelay</a>.</footer>
 </div></main>
 <script>
 const charges=document.querySelector('#charges'),same=document.querySelector('#same'),quality=document.querySelector('#quality'),trace=document.querySelector('#trace');

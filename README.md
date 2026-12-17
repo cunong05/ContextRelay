@@ -41,6 +41,10 @@ Requires Python 3.11 or newer and a free Meko account.
 
 No credentials are committed to this repository. Environment variable names only.
 
+## Benchmark
+
+A three-task paired synthetic benchmark is documented in BENCHMARK.md with raw rows in results.csv. Full context and Meko both passed 3/3 quality gates. Median estimated context tokens among passing runs were 1270 for full context and 86 for Meko. Token counts are character based estimates, not model billing tokens.
+
 ## License
 
 MIT
